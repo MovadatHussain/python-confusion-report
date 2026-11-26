@@ -1,0 +1,10 @@
+{
+  "no": {
+    "precision": 0.5,
+    "recall": 1
+  },
+  "yes": {
+    "precision": null,
+    "recall": 0
+  }
+}
